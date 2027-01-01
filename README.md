@@ -19,5 +19,5 @@ name:        Prem Jha
 location:    Harion, Sarlahi — Nepal 🇳🇵
 focus:       Building apps, software & websites
              using AI tools
-style:       Classic · Neon Dark · Minimal
+
 habit:       Learning in public · Sharing what I build
