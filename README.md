@@ -10,8 +10,6 @@
 
 ---
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3NpaW16NXM4bXBvZnRzZGF6Mm0xbndqdDR0Zms0ZWtxbmN4Z3E4ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" align="right" width="280" alt="Coding GIF" />
-
 ### 🧠 About Me
 
 ```yaml
